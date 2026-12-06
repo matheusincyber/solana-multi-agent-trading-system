@@ -1,3 +1,1 @@
-# Dashboard
-
-Planned dark AgentOps-style animated agent/event dashboard. Not implemented yet.
+Run `python main.py` from the repository root and open `output/dashboard.html` in a browser. The self-contained HTML works offline and can be copied to a phone. Each run regenerates the snapshot alongside its JSON and CSV outputs, including with a custom output directory. Select a station to inspect its data coverage. The public simulator exports synthetic fills and portfolio totals. The separate Debian research system requires its own telemetry adapter.

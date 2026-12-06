@@ -70,7 +70,7 @@ Read the [November 9 development report](docs/2026-11-09-development.md) for mod
 - [ ] Implement six independent agent decision/veto modules.
 - [ ] Develop V1 and V2 separately without overwriting either.
 - [ ] Add optional free read-only timestamped market-data integration.
-- [ ] Build a dark AgentOps-style event dashboard.
+- [x] Add an offline pixel-art trading floor for synthetic run snapshots.
 
 ## Safety
 
